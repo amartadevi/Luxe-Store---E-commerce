@@ -1,0 +1,1358 @@
+[
+  {
+    "id": 1,
+    "title": "Minimalist Suede Jacket",
+    "description": "An exquisite suede jacket crafted from supple calfskin. Designed with a tailored profile, metallic zip closure, and premium inner lining. Features a rich tone inspired by volcanic embers, perfect for layering during cooler transitions.",
+    "price": 218.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 42
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Alexander V.",
+        "rating": 5,
+        "comment": "Outstanding suede quality. The cut is impeccable and the orange-red accent stitching is premium.",
+        "date": "2026-05-14"
+      },
+      {
+        "id": 2,
+        "user": "Marcus K.",
+        "rating": 4,
+        "comment": "Beautiful look, runs slightly snug. Recommend sizing up if you like layering.",
+        "date": "2026-06-01"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Classic Desert Trench Coat",
+    "description": "Double-breasted trench coat in water-resistant organic cotton gabardine. Unlined back panels offer exceptional breathability. Equipped with tortoiseshell buttons and a removable belt for silhouette variations.",
+    "price": 289.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.6,
+      "count": 28
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "David L.",
+        "rating": 5,
+        "comment": "Absolute masterpiece. Works beautifully with both casual denim and trousers.",
+        "date": "2026-04-20"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Ribbed Knit Cashmere Sweater",
+    "description": "Relaxed-fit luxury knit crafted from 100% fine Mongolian cashmere. Boasts a soft ribbed collar, dropped shoulders, and micro-brushed texture. Cozy, lightweight warmth in a timeless natural sand tone.",
+    "price": 195.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.9,
+      "count": 56
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Eleanor P.",
+        "rating": 5,
+        "comment": "Like wearing a warm cloud. Best cashmere purchase I have ever made.",
+        "date": "2026-06-11"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Minimalist Silk Slip Dress",
+    "description": "An elegant bias-cut midi dress spun from premium mulberry silk. Falls gracefully over the body with delicate adjustable spaghetti straps. Features a clean cowl-neck design suited for day-to-night transitions.",
+    "price": 178.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 34
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      }
+    ],
+    "isNew": false,
+    "isSale": true,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Clara T.",
+        "rating": 5,
+        "comment": "Stunning dress. Flattering, silky smooth, and fits perfectly.",
+        "date": "2026-05-30"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Waffle Knit Oversized Sweater",
+    "description": "Constructed from thick organic cotton yarns in an open waffle knit. This mid-weight crewneck sweater delivers thermal comfort and structural drape. An essential layer for casual, off-duty days.",
+    "price": 88.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.5,
+      "count": 51
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Robert M.",
+        "rating": 4,
+        "comment": "Great structure. Cozy and breathable.",
+        "date": "2026-06-03"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Chelsea Suede Leather Boots",
+    "description": "Timeless footwear handcrafted in Spain. Features premium waxed split suede, flexible elastic side panels, and durable crepe soles. Imparts a sleek edge to any outfit.",
+    "price": 162.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 67
+    },
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Nathan W.",
+        "rating": 5,
+        "comment": "Unbelievable quality. Comfortable right out of the box.",
+        "date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Amber Tortoise Sunglasses",
+    "description": "Acetate frames in a rich warm tortoise pattern with premium polarized amber lenses. Built with five-barrel metal hinges for lifelong durability. Features full UV400 sun protection.",
+    "price": 65.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 78
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Amber",
+        "value": "#f5c842"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Leo G.",
+        "rating": 5,
+        "comment": "Matches the Ember & Sand aesthetic perfectly. High-quality construction.",
+        "date": "2026-06-20"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Raw Selvedge Denim Jacket",
+    "description": "Constructed from 13.5oz organic Japanese selvedge denim. This raw finish jacket develops a custom fit and personalized distress patterns over time. Features copper button hardware.",
+    "price": 145.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.4,
+      "count": 19
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": true,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Steve H.",
+        "rating": 4,
+        "comment": "Stiff at first, but molding perfectly. True raw indigo character.",
+        "date": "2026-05-02"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Organic Linen Overshirt",
+    "description": "An lightweight, airy overshirt made of pure organic flax. Features a relaxed collar, utility chest pockets, and real shell buttons. The ultimate warm-weather outer layer.",
+    "price": 95.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.5,
+      "count": 31
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Aaron J.",
+        "rating": 5,
+        "comment": "Light and breezy, perfect for hot beach days.",
+        "date": "2026-06-15"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Minimalist Cardholder Wallet",
+    "description": "Precision laser-cut full-grain Italian leather cardholder wallet. Accommodates 6 cards plus folded cash in an ultra-slim footprint. Built to age with a rich leather patina.",
+    "price": 48.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1574634534894-89d7576c8259?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1574634534894-89d7576c8259?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 112
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Michael S.",
+        "rating": 5,
+        "comment": "Exactly what I wanted. Simplistic, robust stitching, does not bulge.",
+        "date": "2026-05-24"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Canvas Utility Tote Bag",
+    "description": "Constructed from 24oz heavy-duty organic cotton canvas with reinforced flat-grain leather carry handles. Includes an internal zip pocket and side snaps for expandable storage.",
+    "price": 85.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.6,
+      "count": 45
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Sarah B.",
+        "rating": 5,
+        "comment": "Extremely sturdy canvas. Holds my laptop and daily essentials easily.",
+        "date": "2026-06-08"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Warm Cashmere Scarf",
+    "description": "Spun from premium long-fiber cashmere with traditional woven fringes. Provides generous warmth and an incredibly soft touch against the skin. An essential winter classic.",
+    "price": 110.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.9,
+      "count": 61
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Lillian F.",
+        "rating": 5,
+        "comment": "Perfect length and density. Highly recommend in the Ember tone.",
+        "date": "2026-06-19"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Oversized Cashmere Cardigan",
+    "description": "Comfortable slouchy silhouette cardigan featuring a chunky ribbed knit, button-front fastening, and deep pockets. Ideal for wrapping up in style on cold evenings.",
+    "price": 225.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=12",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=13",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=14",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=15",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=16"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 29
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Emma D.",
+        "rating": 5,
+        "comment": "Beautifully slouchy, very comfortable wool weave.",
+        "date": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Minimalist Chronograph Watch",
+    "description": "Modern horology design. Houses a Swiss quartz movement within a 38mm sandblasted stainless steel case. Fitted with a rich natural vegetable-tanned leather strap.",
+    "price": 185.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 48
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Christian R.",
+        "rating": 5,
+        "comment": "Clean watch dial, accurate timing. Get compliments daily.",
+        "date": "2026-06-02"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Corduroy Stitch Cap",
+    "description": "Six-panel cap structured from fine-wale vintage corduroy. Finished with an adjustable brass buckle strap and embroidered logo detailing on the back.",
+    "price": 35.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.5,
+      "count": 89
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Jake P.",
+        "rating": 4,
+        "comment": "Really nice fit and texture. Great color selection.",
+        "date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Relaxed Linen Trousers",
+    "description": "Tailored from heavy flax linen with an elasticated waistband and internal drawcord. Offers structured ease, slash side pockets, and rear button-through pockets.",
+    "price": 120.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.6,
+      "count": 37
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Isabella H.",
+        "rating": 5,
+        "comment": "Lightweight yet sturdy. Beautiful drape.",
+        "date": "2026-05-15"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Tailored Casual Blazer",
+    "description": "Unstructured blazer tailored from a breathable linen-wool blend. Finished with patch pockets, notch lapels, and double back vents. Effortless refinement.",
+    "price": 245.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 22
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Sophia K.",
+        "rating": 5,
+        "comment": "Looks exceptional on my husband. Quality fabric composition.",
+        "date": "2026-04-29"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Chino Trousers",
+    "description": "Constructed from stretch-combed organic cotton twill. A clean-fitting flat front chino trouser with classic pockets and button fastening. Garment-dyed for a soft, worn-in comfort.",
+    "price": 79.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.4,
+      "count": 47
+    },
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": true,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Gary T.",
+        "rating": 4,
+        "comment": "Excellent pants for both office and casual nights.",
+        "date": "2026-05-11"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Ribbed Knit Wrap Skirt",
+    "description": "Engineered midi skirt in an organic cotton wrap construction. Features a heavy-weight ribbed weave that conforms to the shape while offering breathable movement.",
+    "price": 110.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 18
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Julie F.",
+        "rating": 5,
+        "comment": "Fits like a glove, highly flattering.",
+        "date": "2026-06-04"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Premium Wrap Wool Coat",
+    "description": "Luxurious heavyweight double-faced wool coat. Features a drape wrap front design, self-tie belt, and warm deep pockets. Keeps you highly styled throughout the coldest months.",
+    "price": 315.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=20",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=21",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=22",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=23",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=24"
+    ],
+    "rating": {
+      "rate": 4.9,
+      "count": 39
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Charlotte W.",
+        "rating": 5,
+        "comment": "Exceeds my expectations. Exceptionally warm, soft, and feels extremely premium.",
+        "date": "2026-05-28"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Tailored Premium Wool Blazer",
+    "description": "An essential wardrobe tailoring item, cut from premium extra-fine double-faced wool. Features modern structured lines, notch lapels, and a single front button. An elegant layout for versatile styling.",
+    "price": 249.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 21
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Isabella V.",
+        "rating": 5,
+        "comment": "A true classic. Fits perfectly and matches my sand linen pants.",
+        "date": "2026-06-12"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Ribbed Cashmere Midi Dress",
+    "description": "Cozy, high-elegance knit dress woven from pure brushed cashmere. Renders a smooth silhouette draping below the knee, detailed with a warm mock neck. Designed for day-to-night look transitions.",
+    "price": 189.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=22",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=23",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=24",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=25",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=26"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 14
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Elena B.",
+        "rating": 5,
+        "comment": "Warm, elegant, and incredibly soft. Perfect for chilly spring days.",
+        "date": "2026-06-18"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Premium Sand Leather Sneakers",
+    "description": "Minimal court sneakers handmade in Italy. Constructed with full-grain calfskin leather, cushioned footbeds, and stitched cup soles. A clean baseline essential that pairs with shorts, denim, or chinos.",
+    "price": 135.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=1",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=2",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=3",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=4"
+    ],
+    "rating": {
+      "rate": 4.6,
+      "count": 31
+    },
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Nathan F.",
+        "rating": 4,
+        "comment": "Great clean shape, leather is high quality. Runs slightly wide.",
+        "date": "2026-05-27"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Ember Corduroy Cap",
+    "description": "Six-panel cap structured from fine-wale vintage corduroy. Finished with an adjustable brass buckle strap and embroidered logo detailing on the back. Offers a classic streetwear accessory edge.",
+    "price": 28.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=24",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=25",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=26",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=27",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80&sig=28"
+    ],
+    "rating": {
+      "rate": 4.5,
+      "count": 18
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": false,
+    "isSale": true,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Jake R.",
+        "rating": 5,
+        "comment": "Excellent texture and rich orange tone. Very retro look.",
+        "date": "2026-06-03"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Organic Cotton Linen Scarf",
+    "description": "An organic weave crafted of pure linen-cotton yarns. Features a mid-weight loose weave that delivers comfortable breathability and structured accessory layering for warm-to-cool seasons.",
+    "price": 45.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=25",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=26",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=27",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=28",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=29"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 22
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Sarah H.",
+        "rating": 5,
+        "comment": "Lightweight, beautiful natural weave. Protects from breeze easily.",
+        "date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Volcanic Ember Wool Coat",
+    "description": "A striking heavyweight double-faced wool coat. Features a tailored design with deep pockets and a matching waist-tie belt in our signature volcanic terracotta hue.",
+    "price": 340.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=260",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=261",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80&sig=262"
+    ],
+    "rating": {
+      "rate": 4.9,
+      "count": 12
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Victoria M.",
+        "rating": 5,
+        "comment": "Absolutely gorgeous color and superb wool density.",
+        "date": "2026-06-20"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Textured Ribbed Knit Dress",
+    "description": "Constructed from organic cotton blend yarns. This mock-neck midi dress features a soft, heavy-ribbed knit that drapes beautifully for an elevated day-to-night look.",
+    "price": 165.00,
+    "category": "Women",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=270",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=271",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80&sig=272"
+    ],
+    "rating": {
+      "rate": 4.7,
+      "count": 19
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Claire D.",
+        "rating": 5,
+        "comment": "Very flattering fit, highly comfortable to wear all day.",
+        "date": "2026-06-18"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Premium Suede Chelsea Boots",
+    "description": "Handcrafted in Italy from full-grain calfskin suede. Set on durable stacked leather heels with elastic side panels for a modern classic profile.",
+    "price": 220.00,
+    "category": "Men",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=280",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=281",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80&sig=282"
+    ],
+    "rating": {
+      "rate": 4.8,
+      "count": 25
+    },
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      },
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": false,
+    "isSale": true,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Thomas P.",
+        "rating": 5,
+        "comment": "Beautiful suede pile. Looks extremely sleek with dark denim.",
+        "date": "2026-05-15"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Classic Tortoiseshell Sunglasses",
+    "description": "Crafted from durable acetate with polarized scratch-resistant lenses. Hand-polished frame features gold-plated hardware detailing at the temple.",
+    "price": 85.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80&sig=290",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80&sig=291"
+    ],
+    "rating": {
+      "rate": 4.6,
+      "count": 14
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      }
+    ],
+    "isNew": false,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Sophia K.",
+        "rating": 4,
+        "comment": "Lightweight, great fit, blocks glare wonderfully.",
+        "date": "2026-06-05"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Structured Leather Tote Bag",
+    "description": "Pebbled calfskin leather tote bag featuring a spacious unlined interior, drop pocket, and magnetic closure. Modern geometric architecture meets day-to-day functionality.",
+    "price": 195.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=300",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=301"
+    ],
+    "rating": {
+      "rate": 4.9,
+      "count": 8
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Sand",
+        "value": "#fde8d0"
+      },
+      {
+        "name": "Charcoal",
+        "value": "#1a0a00"
+      }
+    ],
+    "isNew": true,
+    "isSale": false,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Julianne B.",
+        "rating": 5,
+        "comment": "Clean shape and holds its structure. Very elegant.",
+        "date": "2026-06-22"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Silk Twill Bandana Scarf",
+    "description": "Crafted from lightweight silk twill, printed with heritage geometric patterns. Perfect as a neck scarf, headband, or accessory detail for your structured tote.",
+    "price": 48.00,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=310",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80&sig=311"
+    ],
+    "rating": {
+      "rate": 4.5,
+      "count": 10
+    },
+    "sizes": [
+      "OS"
+    ],
+    "colors": [
+      {
+        "name": "Ember",
+        "value": "#e8540a"
+      }
+    ],
+    "isNew": false,
+    "isSale": true,
+    "reviews": [
+      {
+        "id": 1,
+        "user": "Rita M.",
+        "rating": 5,
+        "comment": "Soft silk twill with nice deep warm tones. Very versatile.",
+        "date": "2026-06-10"
+      }
+    ]
+  }
+]
